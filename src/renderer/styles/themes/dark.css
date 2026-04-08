@@ -1,0 +1,17 @@
+[data-theme='dark'] {
+  --color-bg: #1a1b1e;
+  --color-bg-secondary: #25262b;
+  --color-bg-tertiary: #2c2e33;
+  --color-text: #c9cdd3;
+  --color-text-secondary: #909399;
+  --color-border: #373a40;
+  --color-primary: #4c9eff;
+  --color-primary-hover: #3b8bff;
+  --color-sidebar-bg: #25262b;
+  --color-toolbar-bg: #1a1b1e;
+  --color-statusbar-bg: #25262b;
+  --color-hover: #2c2e33;
+  --color-active: #373a40;
+  --color-scrollbar: #4a4d52;
+  --color-scrollbar-hover: #6b6e73;
+}

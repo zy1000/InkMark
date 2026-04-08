@@ -1,0 +1,175 @@
+.milkdown-editor .editor,
+.milkdown-editor .ProseMirror {
+  outline: none;
+  padding: 2rem 3rem;
+  min-height: 100%;
+  font-size: 16px;
+  line-height: 1.75;
+  color: var(--color-text);
+}
+
+.milkdown-editor .ProseMirror h1 {
+  font-size: 2em;
+  font-weight: 700;
+  margin-top: 1.5em;
+  margin-bottom: 0.5em;
+  padding-bottom: 0.3em;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.milkdown-editor .ProseMirror h2 {
+  font-size: 1.5em;
+  font-weight: 600;
+  margin-top: 1.5em;
+  margin-bottom: 0.5em;
+  padding-bottom: 0.3em;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.milkdown-editor .ProseMirror h3 {
+  font-size: 1.25em;
+  font-weight: 600;
+  margin-top: 1.2em;
+  margin-bottom: 0.4em;
+}
+
+.milkdown-editor .ProseMirror h4 {
+  font-size: 1.1em;
+  font-weight: 600;
+  margin-top: 1em;
+  margin-bottom: 0.3em;
+}
+
+.milkdown-editor .ProseMirror p {
+  margin-bottom: 0.8em;
+}
+
+.milkdown-editor .ProseMirror a {
+  color: var(--color-primary);
+  text-decoration: none;
+}
+
+.milkdown-editor .ProseMirror a:hover {
+  text-decoration: underline;
+}
+
+.milkdown-editor .ProseMirror strong {
+  font-weight: 600;
+}
+
+.milkdown-editor .ProseMirror code {
+  background: var(--color-bg-tertiary);
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 0.9em;
+  font-family: 'Fira Code', 'Source Code Pro', Menlo, Consolas, monospace;
+}
+
+.milkdown-editor .ProseMirror pre {
+  background: var(--color-bg-tertiary);
+  padding: 1rem 1.25rem;
+  border-radius: 8px;
+  overflow-x: auto;
+  margin: 1em 0;
+}
+
+.milkdown-editor .ProseMirror pre code {
+  background: none;
+  padding: 0;
+  border-radius: 0;
+  font-size: 0.9em;
+  line-height: 1.6;
+}
+
+.milkdown-editor .ProseMirror blockquote {
+  border-left: 4px solid var(--color-primary);
+  margin: 1em 0;
+  padding: 0.5em 1em;
+  color: var(--color-text-secondary);
+  background: var(--color-bg-secondary);
+  border-radius: 0 6px 6px 0;
+}
+
+.milkdown-editor .ProseMirror ul,
+.milkdown-editor .ProseMirror ol {
+  padding-left: 1.5em;
+  margin-bottom: 0.8em;
+}
+
+.milkdown-editor .ProseMirror li {
+  margin-bottom: 0.2em;
+}
+
+.milkdown-editor .ProseMirror li[data-checked='true'],
+.milkdown-editor .ProseMirror li[data-checked='false'] {
+  list-style: none;
+  margin-left: -1.5em;
+  padding-left: 1.5em;
+}
+
+.milkdown-editor .ProseMirror hr {
+  border: none;
+  border-top: 2px solid var(--color-border);
+  margin: 2em 0;
+}
+
+.milkdown-editor .ProseMirror table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 1em 0;
+}
+
+.milkdown-editor .ProseMirror th,
+.milkdown-editor .ProseMirror td {
+  border: 1px solid var(--color-border);
+  padding: 8px 12px;
+  text-align: left;
+}
+
+.milkdown-editor .ProseMirror th {
+  background: var(--color-bg-tertiary);
+  font-weight: 600;
+}
+
+.milkdown-editor .ProseMirror img {
+  max-width: 100%;
+  border-radius: 6px;
+  margin: 0.5em 0;
+}
+
+.milkdown-editor .ProseMirror .math-inline,
+.milkdown-editor .ProseMirror .math-display {
+  font-family: 'KaTeX_Main', serif;
+}
+
+.cm-editor {
+  height: 100%;
+  font-size: 15px;
+  font-family: 'Fira Code', 'Source Code Pro', Menlo, Consolas, monospace;
+}
+
+.cm-editor .cm-content {
+  padding: 1rem 0;
+}
+
+.cm-editor .cm-line {
+  padding: 0 2rem;
+}
+
+.cm-editor .cm-gutters {
+  background: var(--color-bg-secondary);
+  border-right: 1px solid var(--color-border);
+  color: var(--color-text-secondary);
+}
+
+.cm-editor .cm-activeLineGutter {
+  background: var(--color-hover);
+}
+
+.cm-editor .cm-activeLine {
+  background: var(--color-hover);
+}
+
+.cm-editor.cm-focused {
+  outline: none;
+}
