@@ -62,7 +62,7 @@ function countStats(content: string): { wordCount: number; charCount: number; li
 }
 
 const savedTheme = (typeof localStorage !== 'undefined'
-  ? (localStorage.getItem('mark-preview-theme') as Theme)
+  ? (localStorage.getItem('inkmark-theme') as Theme)
   : null) || 'light'
 
 export const useEditorStore = create<EditorState>((set) => ({
@@ -112,14 +112,14 @@ export const useEditorStore = create<EditorState>((set) => ({
   setSidebarTab: (sidebarTab) => set({ sidebarTab }),
 
   setTheme: (theme) => {
-    localStorage.setItem('mark-preview-theme', theme)
+    localStorage.setItem('inkmark-theme', theme)
     set({ theme })
   },
 
   toggleTheme: () =>
     set((state) => {
       const theme = state.theme === 'light' ? 'dark' : 'light'
-      localStorage.setItem('mark-preview-theme', theme)
+      localStorage.setItem('inkmark-theme', theme)
       return { theme }
     }),
 

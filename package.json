@@ -1,5 +1,5 @@
 {
-  "name": "mark-preview",
+  "name": "inkmark",
   "version": "1.0.0",
   "description": "A modern Markdown WYSIWYG desktop editor",
   "main": "./out/main/index.js",

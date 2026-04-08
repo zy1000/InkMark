@@ -20,7 +20,7 @@ export function useMenuActions(): void {
           fileName: result.filePath.replace(/\\/g, '/').split('/').pop() || '未命名',
           isDirty: false
         })
-        window.api.setTitle(`MarkPreview - ${result.filePath}`)
+        window.api.setTitle(`InkMark - ${result.filePath}`)
       }
     }
   }, [])
@@ -29,7 +29,7 @@ export function useMenuActions(): void {
     const result = await window.api.openFile()
     if (result) {
       loadContent(result.content, result.filePath)
-      window.api.setTitle(`MarkPreview - ${result.filePath}`)
+      window.api.setTitle(`InkMark - ${result.filePath}`)
     }
   }, [loadContent])
 
@@ -42,7 +42,7 @@ export function useMenuActions(): void {
         fileName: result.filePath.replace(/\\/g, '/').split('/').pop() || '未命名',
         isDirty: false
       })
-      window.api.setTitle(`MarkPreview - ${result.filePath}`)
+      window.api.setTitle(`InkMark - ${result.filePath}`)
     }
   }, [])
 
@@ -58,7 +58,7 @@ export function useMenuActions(): void {
       switch (action) {
         case 'new-file':
           newFile()
-          window.api.setTitle('MarkPreview')
+          window.api.setTitle('InkMark')
           break
         case 'open-file':
           openFile()
@@ -77,7 +77,7 @@ export function useMenuActions(): void {
           if (fp) {
             window.api.readFile(fp).then((c) => {
               loadContent(c, fp)
-              window.api.setTitle(`MarkPreview - ${fp}`)
+              window.api.setTitle(`InkMark - ${fp}`)
             })
           }
           break

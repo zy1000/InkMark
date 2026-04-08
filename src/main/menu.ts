@@ -88,7 +88,7 @@ export function createMenu(getWindow: WindowGetter): void {
       label: '帮助',
       submenu: [
         {
-          label: '关于 MarkPreview',
+          label: '关于 InkMark',
           click: () => send('about')
         }
       ]

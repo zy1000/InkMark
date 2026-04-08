@@ -15,7 +15,7 @@ function createWindow(): void {
     minWidth: 900,
     minHeight: 600,
     show: false,
-    title: 'MarkPreview',
+    title: 'InkMark',
     frame: true,
     webPreferences: {
       preload: join(__dirname, '../preload/index.js'),

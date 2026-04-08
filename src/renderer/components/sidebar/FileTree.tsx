@@ -89,7 +89,7 @@ export default function FileTree(): JSX.Element {
     try {
       const content = await window.api.readFile(filePath)
       loadContent(content, filePath)
-      window.api.setTitle(`MarkPreview - ${filePath}`)
+      window.api.setTitle(`InkMark - ${filePath}`)
     } catch (err) {
       console.error('Failed to read file:', err)
     }

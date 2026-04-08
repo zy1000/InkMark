@@ -1,5 +1,5 @@
-appId: com.markpreview.app
-productName: MarkPreview
+appId: com.inkmark.app
+productName: InkMark
 directories:
   buildResources: build
   output: release/${version}
@@ -14,7 +14,7 @@ files:
 asarUnpack:
   - resources/**
 win:
-  executableName: MarkPreview
+  executableName: InkMark
   target:
     - target: nsis
       arch:
@@ -33,7 +33,7 @@ nsis:
   perMachine: false
   allowToChangeInstallationDirectory: true
   deleteAppDataOnUninstall: false
-  shortcutName: MarkPreview
+  shortcutName: InkMark
   artifactName: ${name}-${version}-setup.${ext}
 mac:
   target:
